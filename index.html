@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="متجر احترافي لبيع البريست السينمائية لبرامج After Effects و Premiere Pro - حول مقاطعك إلى تحف فنية">
+    <title>CinePresets - متجر البريست السينمائية الاحترافية</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+
+    <!-- Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <nav>
+            <div class="logo">CinePresets</div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#products">المنتجات</a></li>
+                <li><a href="#reviews">التقييمات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+                <li id="authButtons">
+                    <a href="/login" class="btn btn-secondary" style="padding: 0.6rem 1.5rem; font-size: 0.9rem;">
+                        <i class="fas fa-sign-in-alt"></i> دخول
+                    </a>
+                </li>
+                <li class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>حول مقاطعك إلى تحف سينمائية</h1>
+                <p>اكتشف مجموعتنا الحصرية من البريست الاحترافية لبرامج After Effects و Premiere Pro. تدرجات لونية
+                    سينمائية، تأثيرات بصرية مذهلة، وجودة هوليوودية بلمسة واحدة.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('products')">
+                        <span>استكشف المنتجات</span>
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('reviews')">
+                        <span>آراء العملاء</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="preview-card">
+                    <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=800&h=600&fit=crop"
+                        alt="Cinematic Preview" id="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <div class="section-header">
+            <h2>مكتبة البريست الاحترافية</h2>
+            <p>مجموعة مختارة بعناية من أفضل البريست السينمائية للمحترفين</p>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=600&h=400&fit=crop"
+                        alt="Cinematic Orange & Teal">
+                    <span class="product-badge">الأكثر مبيعاً</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">After Effects & Premiere Pro</div>
+                    <h3>Cinematic Orange & Teal</h3>
+                    <p>تدرج لوني سينمائي كلاسيكي بألوان البرتقالي والأزرق المخضر. مثالي للأفلام والإعلانات التجارية.</p>
+                    <div class="product-footer">
+                        <div class="product-price">$29</div>
+                        <button class="add-to-cart" onclick="addToCart('Cinematic Orange & Teal', 29)">
+                            <i class="fas fa-cart-plus"></i> أضف للسلة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&h=400&fit=crop"
+                        alt="Film Noir">
+                    <span class="product-badge">جديد</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">After Effects</div>
+                    <h3>Film Noir Collection</h3>
+                    <p>مجموعة كاملة من تأثيرات الأبيض والأسود الكلاسيكية مع تباين عالي وأجواء درامية.</p>
+                    <div class="product-footer">
+                        <div class="product-price">$39</div>
+                        <button class="add-to-cart" onclick="addToCart('Film Noir Collection', 39)">
+                            <i class="fas fa-cart-plus"></i> أضف للسلة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1495954484750-af469f2f9be5?w=600&h=400&fit=crop"
+                        alt="Golden Hour">
+                    <span class="product-badge">حصري</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Premiere Pro</div>
+                    <h3>Golden Hour Magic</h3>
+                    <p>تدرجات لونية دافئة تحاكي سحر الساعة الذهبية. مثالي لمقاطع السفر والطبيعة.</p>
+                    <div class="product-footer">
+                        <div class="product-price">$34</div>
+                        <button class="add-to-cart" onclick="addToCart('Golden Hour Magic', 34)">
+                            <i class="fas fa-cart-plus"></i> أضف للسلة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=400&fit=crop"
+                        alt="Cyberpunk Neon">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">After Effects & Premiere Pro</div>
+                    <h3>Cyberpunk Neon Dreams</h3>
+                    <p>تأثيرات نيون مستقبلية بألوان زاهية. مثالي لمقاطع التكنولوجيا والخيال العلمي.</p>
+                    <div class="product-footer">
+                        <div class="product-price">$44</div>
+                        <button class="add-to-cart" onclick="addToCart('Cyberpunk Neon Dreams', 44)">
+                            <i class="fas fa-cart-plus"></i> أضف للسلة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600&h=400&fit=crop"
+                        alt="Vintage Film">
+                    <span class="product-badge">الأكثر مبيعاً</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Premiere Pro</div>
+                    <h3>Vintage Film Look</h3>
+                    <p>مظهر الأفلام القديمة مع حبيبات الفيلم والألوان الباهتة. نوستالجيا حقيقية.</p>
+                    <div class="product-footer">
+                        <div class="product-price">$32</div>
+                        <button class="add-to-cart" onclick="addToCart('Vintage Film Look', 32)">
+                            <i class="fas fa-cart-plus"></i> أضف للسلة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop"
+                        alt="Sci-Fi Bundle">
+                    <span class="product-badge">باقة</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">After Effects & Premiere Pro</div>
+                    <h3>Sci-Fi Complete Bundle</h3>
+                    <p>باقة كاملة من 15 بريست للخيال العلمي مع تأثيرات مستقبلية وألوان فضائية.</p>
+                    <div class="product-footer">
+                        <div class="product-price">$99</div>
+                        <button class="add-to-cart" onclick="addToCart('Sci-Fi Complete Bundle', 99)">
+                            <i class="fas fa-cart-plus"></i> أضف للسلة
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews">
+        <div class="section-header">
+            <h2>آراء عملائنا</h2>
+            <p>ماذا يقول المحترفون عن منتجاتنا</p>
+        </div>
+        <div class="reviews-container">
+            <!-- Review 1 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://i.pravatar.cc/150?img=12" alt="أحمد محمد" class="reviewer-avatar">
+                    <div class="reviewer-info">
+                        <h4>أحمد محمد</h4>
+                        <div class="reviewer-role">مخرج سينمائي</div>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    "البريست السينمائية من CinePresets غيرت طريقة عملي تماماً. الجودة استثنائية والنتائج احترافية بكل
+                    معنى الكلمة. وفرت علي ساعات من العمل في التدريج اللوني."
+                </p>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://i.pravatar.cc/150?img=45" alt="سارة العلي" class="reviewer-avatar">
+                    <div class="reviewer-info">
+                        <h4>سارة العلي</h4>
+                        <div class="reviewer-role">صانعة محتوى</div>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    "مذهل! استخدمت باقة Golden Hour في آخر فيديو لي وكانت النتيجة خيالية. عملائي لاحظوا الفرق فوراً.
+                    استثمار يستحق كل قرش."
+                </p>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://i.pravatar.cc/150?img=33" alt="خالد السعيد" class="reviewer-avatar">
+                    <div class="reviewer-info">
+                        <h4>خالد السعيد</h4>
+                        <div class="reviewer-role">مصور فيديو محترف</div>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    "أفضل بريست استخدمتها على الإطلاق! التوافق مع After Effects و Premiere Pro ممتاز، والتأثيرات سلسة
+                    وطبيعية. أنصح بها بشدة لكل محترف."
+                </p>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://i.pravatar.cc/150?img=28" alt="ليلى حسن" class="reviewer-avatar">
+                    <div class="reviewer-info">
+                        <h4>ليلى حسن</h4>
+                        <div class="reviewer-role">مونتيرة فيديو</div>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    "الباقة الكاملة Sci-Fi Bundle كانت صفقة رائعة! 15 بريست بجودة عالية جداً. استخدمتها في مشروع إعلاني
+                    كبير وكان العميل منبهر بالنتيجة."
+                </p>
+            </div>
+
+            <!-- Review 5 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://i.pravatar.cc/150?img=51" alt="عمر الزهراني" class="reviewer-avatar">
+                    <div class="reviewer-info">
+                        <h4>عمر الزهراني</h4>
+                        <div class="reviewer-role">يوتيوبر</div>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    "كمنشئ محتوى على يوتيوب، هذه البريست رفعت جودة فيديوهاتي لمستوى احترافي. سهلة الاستخدام ونتائجها
+                    فورية. أفضل شراء قمت به هذا العام!"
+                </p>
+            </div>
+
+            <!-- Review 6 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://i.pravatar.cc/150?img=47" alt="نورة المطيري" class="reviewer-avatar">
+                    <div class="reviewer-info">
+                        <h4>نورة المطيري</h4>
+                        <div class="reviewer-role">مصممة موشن جرافيك</div>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    "Film Noir Collection أضافت بعداً جديداً لمشاريعي. التأثيرات الدرامية والتباين العالي يعطي شعور
+                    سينمائي حقيقي. متحمسة لتجربة باقي المنتجات!"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>CinePresets</h3>
+                <p>نحن متخصصون في تقديم أفضل البريست السينمائية الاحترافية لمحرري الفيديو والمصورين. منتجاتنا مصممة
+                    بعناية فائقة لتوفير جودة هوليوودية بلمسة واحدة.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                    <li><a href="#reviews">التقييمات</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>الدعم</h3>
+                <ul class="footer-links">
+                    <li><a href="#">الأسئلة الشائعة</a></li>
+                    <li><a href="#">دليل الاستخدام</a></li>
+                    <li><a href="#">سياسة الاسترجاع</a></li>
+                    <li><a href="#">الدعم الفني</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <ul class="footer-links">
+                    <li><i class="fas fa-envelope"></i> info@cinepresets.com</li>
+                    <li><i class="fas fa-phone"></i> +966 50 123 4567</li>
+                    <li><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CinePresets. جميع الحقوق محفوظة. صُنع بـ <i class="fas fa-heart"
+                    style="color: var(--color-primary);"></i> للمبدعين</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
